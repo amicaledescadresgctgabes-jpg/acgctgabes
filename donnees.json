@@ -96,5 +96,19 @@
     "etat": "Annonce",
     "date_limite_participation": "2026-12-05T23:00:00.000Z",
     "date_ajout": "2026-11-23T23:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "titre": "Jeux d'action",
+    "date_event": "2027-01-04T23:00:00.000Z",
+    "lieu": "Club des Cadres à Sfax",
+    "categorie": "Spectacles",
+    "prix": 5,
+    "description": "rencontres psychopatiques",
+    "affiche_url": "",
+    "lien_formulaire": "",
+    "etat": "Annonce",
+    "date_limite_participation": "2027-01-02T23:00:00.000Z",
+    "date_ajout": "2026-11-25T23:00:00.000Z"
   }
 ]
