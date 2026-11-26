@@ -110,5 +110,19 @@
     "etat": "Annonce",
     "date_limite_participation": "2027-01-02T23:00:00.000Z",
     "date_ajout": "2026-11-25T23:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "titre": "Momie FIlm",
+    "date_event": "2026-11-29T23:00:00.000Z",
+    "lieu": "Club des Cadres à Gabès",
+    "categorie": "Activités culturelles",
+    "prix": 10,
+    "description": "Remontée dans le temps des activités cinémato",
+    "affiche_url": "",
+    "lien_formulaire": "",
+    "etat": "Participation ouverte",
+    "date_limite_participation": "2026-11-29T23:00:00.000Z",
+    "date_ajout": "2026-11-25T23:00:00.000Z"
   }
 ]
