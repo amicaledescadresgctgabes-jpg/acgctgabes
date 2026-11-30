@@ -124,5 +124,19 @@
     "etat": "Participation ouverte",
     "date_limite_participation": "2026-11-29T23:00:00.000Z",
     "date_ajout": "2026-11-25T23:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "titre": "Dracula Non Stop",
+    "date_event": "2026-12-16T23:00:00.000Z",
+    "lieu": "club des cadres à Gabes",
+    "categorie": "Spectacles",
+    "prix": 25,
+    "description": "Soirée Dracula Non stop, boissons inclus",
+    "affiche_url": "",
+    "lien_formulaire": "https://docs.google.com/forms/d/e/1FAIpQLSdmIZ-qV-k5CkvTeeHmdSi9Q51VT-XoukktoEmOqhyaNDWGMA/viewform?usp=publish-editor",
+    "etat": "Participation ouverte",
+    "date_limite_participation": "2026-12-15T23:00:00.000Z",
+    "date_ajout": "2026-11-29T23:00:00.000Z"
   }
 ]
